@@ -12,39 +12,47 @@
   <meta property="og:url" content="https://alexmarple.com/">
   <meta property="og:image" content="https://alexmarple.com/portrait.jpeg">
   <link rel="icon" href="./favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="stage">
     <figure class="photo">
-      <img
-        src="portrait.jpeg"
-        alt="Alex Marple, in sunglasses and a denim jacket, walking with a small dog riding in a backpack."
-        width="1565"
-        height="1037"
-        fetchpriority="high"
-        decoding="async"
-      >
+      <picture>
+        <source srcset="portrait.avif" type="image/avif">
+        <source srcset="portrait.webp" type="image/webp">
+        <img
+          src="portrait.jpeg"
+          alt="Alex Marple, in sunglasses and a denim jacket, walking with a small dog riding in a backpack."
+          width="1565"
+          height="1037"
+          fetchpriority="high"
+        >
+      </picture>
     </figure>
     <main class="copy">
-      <h1>Hi, I'm Alex Marple</h1>
-      <p class="intro">I'm a software engineer living in the Bay Area.</p>
-      <p class="work">I'm the founder and chief engineer of <a href="https://www.silcrowai.com" target="_blank" rel="noopener noreferrer">SilcrowAI</a>. I recently helped to build an AI tool for <a href="https://whisper.fans" target="_blank" rel="noopener noreferrer">Whisper</a>. I've also worked at <a href="https://www.authzed.com" target="_blank" rel="noopener noreferrer">AuthZed</a>, <a href="https://www.documentcrunch.com" target="_blank" rel="noopener noreferrer">Document Crunch</a>, <a href="https://www.meltano.com" target="_blank" rel="noopener noreferrer">Meltano</a>, <a href="https://www.postlight.com" target="_blank" rel="noopener noreferrer">Postlight</a>, <a href="https://www.elizabethwarren.com" target="_blank" rel="noopener noreferrer">Warren for President</a>, <a href="https://www.redhat.com" target="_blank" rel="noopener noreferrer">Red Hat</a>, <a href="https://www.coreos.com" target="_blank" rel="noopener noreferrer">CoreOS</a>, and <a href="https://www.digitas.com" target="_blank" rel="noopener noreferrer">Digitas</a>. In another life I worked at <a href="https://www.perkinscoie.com" target="_blank" rel="noopener noreferrer">Perkins Coie</a> and at the <a href="https://www.leg.wa.gov" target="_blank" rel="noopener noreferrer">Washington State Senate</a>.</p>
-      <p class="life">In my free time I like to <span class="emoji">&#x1F3C3;</span>, pet my <span class="emoji">&#x1F415;</span>, and <span class="emoji">&#x1F373;</span>.</p>
-      <p class="email">Need something? <a href="mailto:alexmarple@gmail.com">Feel free to get at me.</a></p>
-      <nav class="links" aria-label="Elsewhere">
+      <div class="bio">
+        <h1>Hi, I'm Alex Marple</h1>
+        <p class="intro">I'm the lead engineer at <a href="https://www.goodgriefrelief.co" target="_blank" rel="noopener noreferrer">Good Grief</a>.</p>
+        <p>As you can see, I'm also a guy with a dog and a beard. You can find me in Phoenix, Arizona but I'm always traveling around so who knows.</p>
+        <p class="email">Need something? <a href="mailto:alexmarple@gmail.com">Feel free to get at me.</a></p>
+        <nav class="links" aria-label="Elsewhere">
         <a href="https://www.linkedin.com/in/alexmarple" target="_blank" rel="noopener noreferrer" aria-label="Alex Marple's LinkedIn page">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.05c.53-1 1.84-2.1 3.79-2.1 4.05 0 4.8 2.67 4.8 6.14V24h-4v-7.7c0-1.84-.03-4.2-2.56-4.2-2.56 0-2.95 2-2.95 4.06V24h-4V8.5z"/></svg>
         </a>
         <a href="https://www.github.com/alexmarple" target="_blank" rel="noopener noreferrer" aria-label="Alex Marple's GitHub page">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.38.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/></svg>
         </a>
-      </nav>
+        </nav>
+      </div>
+      <p class="credit">Photo by NegativeNathan</p>
     </main>
   </div>
-  <script src="main.js" defer></script>
+  <script>
+    console.log(
+      "%cIs there life on Mars?",
+      "background: #111; color: #fff; font-size: 2rem; font-family: sans-serif;"
+    );
+  </script>
 </body>
 </html>
