@@ -1,66 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-51741214-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'UA-51741214-1');
-  </script>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Oh, hi Marps.</title>
-  <link rel="shortcut icon" href="./favicon.ico">
   <meta name="description" content="Alex Marple is a real cool guy.">
-  <meta name="keywords" content="Alex Marple, web developer, web engineer, front-end engineer, frontend engineer, Marple, front-end developer, frontend developer, fullstack engineer, full-stack engineer, javascript engineer">
-  <link href="https://fonts.googleapis.com/css?family=Bungee+Shade" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet">
-  <style>html{box-sizing:border-box}body,html{width:100%;height:100%;margin:0;padding:0}body{background:#f5ede3;font-family:Lato,sans-serif}.stripe{height:20px;border-bottom:5px solid #f4d03f;background:#f60}.info{display:flex;flex-direction:column;align-items:center}h1{font-size:6em;margin-top:60px;margin-bottom:60px;font-family:'Bungee Shade',sans-serif}.intro,.work,.life,.email,.links{width:55vw;text-align:center}.links a{font-size:2.5em;margin:5px;color:#f60}.emoji{font-size:1.7em}p{font-size:1.7em;margin-bottom:10px;margin-top:10px}a{color:#69f;text-decoration:none;transition:1s}a:hover{background:#f4d03f;color:#000}hr{width:20%;border:1px solid #154890;margin:30px 0}@media (max-width:1276px){h1{font-size:4em;text-align:center}.email,.intro,.life,.links,.work{width:90vw}.links{margin-bottom:60px}}.dark-blue{color:#154890}.light-blue{color:#69f}.orange{color:#f60}.yellow{color:#f4d03f}.green{color:#229954}</style>
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="Oh, hi Marps.">
+  <meta property="og:description" content="Alex Marple is a real cool guy.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alexmarple.com/">
+  <meta property="og:image" content="https://alexmarple.com/portrait.jpeg">
+  <link rel="icon" href="./favicon.ico">
+  <link rel="preload" href="fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-  <div class="stripe"></div>
-    <main class="info">
-      <section class="name">
-          <h1><span>H</span><span>i</span><span>,</span> <span>I</span><span>'</span><span>m</span> <span>A</span><span>l</span><span>e</span><span>x</span> <span>M</span><span>a</span><span>r</span><span>p</span><span>l</span><span>e</span></h1>
-      </section>
-      <section class="intro">
-        <p>I'm a software engineer living in the Bay Area.</p>
-      </section>
-      <section class="work">
-        <p>I'm the founder and chief engineer of <a href="https://www.silcrowai.com" target='_blank'>SilcrowAI</a>. I've also worked at <a href="https://www.authzed.com" target="_blank" aria-label="AuthZed">AuthZed</a>, <a href="https://www.documentcrunch.com" target="_blank" aria-label="Document Crunch">Document Crunch</a>, <a href="https://www.meltano.com">Meltano</a>, <a href="https://www.postlight.com">Postlight</a>, <a href="https://www.elizabethwarren.com" target="_blank" aria-label="Elizabeth Warren for president">Warren for President</a>, <a href="https://www.redhat.com" target="_blank" aria-label="Red Hat website">Red Hat</a>, <a href="https://www.coreos.com" target="_blank" aria-label="CoreOS website">CoreOS</a>, and <a href="https://www.digitas.com" target="_blank" aria-label="Digitas website">Digitas</a>. In another life I worked at <a href="https://www.perkinscoie.com" target="_blank" aria-label="Perkins Coie website">Perkins Coie</a> and at the <a href="http://www.leg.wa.gov" target="_blank" aria-label="Washington State Senate website">Washington State Senate</a>.</p>
-      </section>
-      <section class="life">
-        <p>In my free time I like to <span class="emoji">&#x1F3C3;</span>, pet my <span class="emoji">&#x1F415;</span>, and <span class="emoji">&#x1F373;</span>.</p>
-      </section>
-      <section class="email">
-        <p>Need something? <a href="mailto:alexmarple@gmail.com" aria-label="Send an email to Alex Marple">Feel free to get at me.</a></p>
-      </section>
-      <hr>
-      <section class="links">
-        <a href="https://www.linkedin.com/in/alexmarple" aria-label="Alex Marple's LinkedIn page"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://www.github.com/alexmarple" aria-label="Alex Marple's GitHub page"><i class="fab fa-github"></i></a>
-      </section>
+  <div class="stage">
+    <figure class="photo">
+      <picture>
+        <source srcset="portrait.avif" type="image/avif">
+        <source srcset="portrait.webp" type="image/webp">
+        <img
+          src="portrait.jpeg"
+          alt="Alex Marple, in sunglasses and a denim jacket, walking with a small dog riding in a backpack."
+          width="1565"
+          height="1037"
+          fetchpriority="high"
+        >
+      </picture>
+    </figure>
+    <main class="copy">
+      <div class="bio">
+        <h1>Hi, I'm Alex Marple</h1>
+        <p class="intro">I'm the lead engineer at <a href="https://www.goodgriefrelief.co" target="_blank" rel="noopener noreferrer">Good Grief</a>.</p>
+        <p>As you can see, I'm also a guy with a dog and a beard. You can find me in Phoenix, Arizona but I'm always traveling around so who knows.</p>
+        <p class="email">Need something? <a href="mailto:alexmarple@gmail.com">Feel free to get at me.</a></p>
+        <nav class="links" aria-label="Elsewhere">
+        <a href="https://www.linkedin.com/in/alexmarple" target="_blank" rel="noopener noreferrer" aria-label="Alex Marple's LinkedIn page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.88 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zM8.5 8.5h3.8v2.1h.05c.53-1 1.84-2.1 3.79-2.1 4.05 0 4.8 2.67 4.8 6.14V24h-4v-7.7c0-1.84-.03-4.2-2.56-4.2-2.56 0-2.95 2-2.95 4.06V24h-4V8.5z"/></svg>
+        </a>
+        <a href="https://www.github.com/alexmarple" target="_blank" rel="noopener noreferrer" aria-label="Alex Marple's GitHub page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.38.6.11.82-.26.82-.58 0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.05.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.89-.01 3.29 0 .32.22.7.83.58A12.01 12.01 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"/></svg>
+        </a>
+        </nav>
+      </div>
+      <p class="credit">Photo by NegativeNathan</p>
     </main>
-  <script type="text/javascript">
-  const letters = document.querySelectorAll('.name h1 span');
-  const colorClasses = ["dark-blue", "light-blue", "orange", "yellow", "green"];
-  let offset = 0;
-  const timer = window.setInterval(() => {
-   	letters.forEach((letter, index) =>{
-    	const classnameIndex = (offset + index) % colorClasses.length;
-    	letter.className = colorClasses[classnameIndex];
-    });
-    ++offset;
-  }, 1000);
-  console.log("%cIs there life on Mars?", "background: tomato; color: #fff; font-size: 5em;");
+  </div>
+  <script>
+    console.log(
+      "%cIs there life on Mars?",
+      "background: #111; color: #fff; font-size: 2rem; font-family: sans-serif;"
+    );
   </script>
 </body>
-
 </html>
